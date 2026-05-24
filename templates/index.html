@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Phishing Detector</title>
+
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>🛡 AI Phishing Detector</h1>
+
+      <form method="POST">
+        <textarea
+          name="email"
+          placeholder="Paste suspicious email here..."
+          required
+        ></textarea>
+
+        <button type="submit">Analyze Email</button>
+      </form>
+
+      <h2>{{ prediction }}</h2>
+    </div>
+  </body>
+</html>
